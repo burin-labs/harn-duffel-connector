@@ -78,3 +78,8 @@ harn test tests
 
 Implementation is tracked in
 [issue #1](https://github.com/burin-labs/harn-duffel-connector/issues/1).
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
